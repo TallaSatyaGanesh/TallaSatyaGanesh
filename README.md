@@ -21,7 +21,7 @@
   </a>
 </p>
 
----
+-----
 
 ## 👨‍💻 About Me
 
@@ -38,7 +38,7 @@ Software Engineering, Artificial Intelligence, and Machine Learning.
 My goal is to build reliable, useful, and intelligent applications by
 combining software development with AI.
 
----
+-----
 
 ## 🚀 Featured Projects
 
@@ -100,7 +100,7 @@ product management and shopping workflows.
 
 **Tech stack:** Java, JSP, Servlets, JDBC, MySQL, HTML, CSS, JavaScript
 
----
+-----
 
 ## 🛠️ Technical Skills
 
@@ -134,7 +134,7 @@ product management and shopping workflows.
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
 </p>
 
----
+-----
 
 ## 💼 Experience
 
@@ -156,7 +156,7 @@ National Institute of Technology, Warangal
 - Completed practical training in Salesforce Administration,
   Apex development, and Lightning Web Components.
 
----
+-----
 
 ## 📊 GitHub Statistics
 
@@ -181,7 +181,7 @@ National Institute of Technology, Warangal
   />
 </p>
 
----
+-----
 
 ## 🤝 Let's Connect
 
